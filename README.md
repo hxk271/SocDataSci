@@ -98,3 +98,30 @@
 ## 제12주차(Streamlit 입문)
 
 -  [**강의안**](https://github.com/hxk271/SocDataSci/blob/main/archive/W12.ipynb)
+
+
+<br/>
+
+## 제13주차(데이터 대시보드 구축)
+
+-  [**강의안**](https://github.com/hxk271/SocDataSci/blob/main/archive/W13.ipynb)
+
+
+<br/>
+
+## 제14주차(LLM APIs 사용)
+
+-  [**강의안**](https://github.com/hxk271/SocDataSci/blob/main/archive/W14.ipynb)
+
+
+<br/>
+
+## 제15주차(기말시험)
+
+-  [**문제**](https://github.com/hxk271/SocDataSci/blob/main/archive/final.pdf)
+
+✅ 안내: 제출 데드라인은 12월 18일 자정입니다.
+
+<br/>
+
+사랑하는 2026년 2학기 소셜데이터사이언스 수강생 여러분, 한 학기동안 수고 많았습니다!

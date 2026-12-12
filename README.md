@@ -120,7 +120,7 @@
 
 -  [**문제**](https://github.com/hxk271/SocDataSci/blob/main/archive/final.pdf)
 
-✅ 안내: 제출 데드라인은 12월 18일 자정입니다.
+✅ 안내: 제출 데드라인은 12월 20일 자정입니다.
 
 <br/>
 
